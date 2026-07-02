@@ -67,7 +67,14 @@ DISTRICTS = {
 HD_IMAGE = (8 * 1024, 6 * 1024)  # 8192 × 6144
 HD_VIEW_HEIGHT = 1500.0
 # Per-district view_height overrides (re-baked with a wider frame than the 1500 default).
-VH_OVERRIDE = {"hk-airport": 3300.0}  # enlarged to fit the whole ~4km HKIA
+VH_OVERRIDE = {
+    "hk-airport": 3300.0,  # enlarged to fit the whole ~4km HKIA
+    # aberdeen: the f2 visualisation tileset has a DEEP-LOD data hole at Aberdeen/Ap Lei
+    # Chau — vh1500 requests the missing tiles and ~95% of the frame renders clear-colour
+    # (deterministic; reproduced across bakes). vh3000's coarser LOD renders fully
+    # (typhoon shelter, sampans, both shores) at 2px/m — the downtown-family density.
+    "aberdeen": 3000.0,
+}
 
 # Overview maps — PROVISIONAL params (see module docstring). image sizes are the
 # real baked DZI dimensions; center/view_height are best-estimates pending a fit.

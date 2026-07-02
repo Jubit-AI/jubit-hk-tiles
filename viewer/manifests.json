@@ -19,16 +19,16 @@
       "type": "orthographic-dimetric",
       "azimuthDeg": -15.0,
       "elevationDeg": -26.565,
-      "viewHeightMeters": 1500.0,
+      "viewHeightMeters": 3000.0,
       "targetHeightMeters": 5.0,
       "metersPerDegLat": 111320.0
     },
     "bboxOrder": "[w,s,e,n]",
     "bbox": [
-      114.14041227349853,
-      22.23112316928188,
-      114.16758772650147,
-      22.264876830718123
+      114.12682454699706,
+      22.214246338563758,
+      114.18117545300294,
+      22.281753661436245
     ],
     "note": "geo<->image is the dimetric ortho projection (azimuth+elevation foreshortening), NOT a bbox lerp. Use scripts/geo_transform.py / life/geo/project.js. bbox is a bounds hint only."
   },

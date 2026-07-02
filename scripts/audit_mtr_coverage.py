@@ -32,6 +32,9 @@ MAPS = [
     "kennedy-town-hku-hd.dzi", "tst-hd.dzi", "mongkok-hd.dzi", "sham-shui-po-hd.dzi",
     "kai-tak-hd.dzi", "sha-tin-hd.dzi", "wong-tai-sin-hd.dzi", "aberdeen-hd.dzi",
     "ocean-park-hd.dzi", "hk-airport-hd.dzi", "hk-disneyland-hd.dzi",
+    "tsuen-wan-hd.dzi", "tuen-mun-hd.dzi", "tseung-kwan-o-hd.dzi", "kowloon-tong-hd.dzi",
+    "yuen-long-hd.dzi", "tai-po-hd.dzi", "fanling-sheung-shui-hd.dzi", "tin-shui-wai-hd.dzi",
+    "tung-chung-hd.dzi", "cuhk-hd.dzi", "hkust-hd.dzi",
 ]
 
 

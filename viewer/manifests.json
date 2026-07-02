@@ -131,6 +131,72 @@
     ],
     "note": "geo<->image is the dimetric ortho projection (azimuth+elevation foreshortening), NOT a bbox lerp. Use scripts/geo_transform.py / life/geo/project.js. bbox is a bounds hint only."
   },
+  "cuhk-hd.dzi": {
+    "schemaVersion": 1,
+    "dzi": "cuhk-hd.dzi",
+    "image": {
+      "width": 8192,
+      "height": 6144
+    },
+    "tile": {
+      "size": 256,
+      "overlap": 1,
+      "format": "png"
+    },
+    "center": {
+      "lat": 22.4196,
+      "lon": 114.2068
+    },
+    "projection": {
+      "type": "orthographic-dimetric",
+      "azimuthDeg": -15.0,
+      "elevationDeg": -26.565,
+      "viewHeightMeters": 1500.0,
+      "targetHeightMeters": 5.0,
+      "metersPerDegLat": 111320.0
+    },
+    "bboxOrder": "[w,s,e,n]",
+    "bbox": [
+      114.19319554489181,
+      22.402723169281877,
+      114.2204044551082,
+      22.43647683071812
+    ],
+    "note": "geo<->image is the dimetric ortho projection (azimuth+elevation foreshortening), NOT a bbox lerp. Use scripts/geo_transform.py / life/geo/project.js. bbox is a bounds hint only."
+  },
+  "fanling-sheung-shui-hd.dzi": {
+    "schemaVersion": 1,
+    "dzi": "fanling-sheung-shui-hd.dzi",
+    "image": {
+      "width": 8192,
+      "height": 6144
+    },
+    "tile": {
+      "size": 256,
+      "overlap": 1,
+      "format": "png"
+    },
+    "center": {
+      "lat": 22.497,
+      "lon": 114.133
+    },
+    "projection": {
+      "type": "orthographic-dimetric",
+      "azimuthDeg": -15.0,
+      "elevationDeg": -26.565,
+      "viewHeightMeters": 1500.0,
+      "targetHeightMeters": 5.0,
+      "metersPerDegLat": 111320.0
+    },
+    "bboxOrder": "[w,s,e,n]",
+    "bbox": [
+      114.11938794599632,
+      22.480123169281878,
+      114.14661205400367,
+      22.51387683071812
+    ],
+    "note": "geo<->image is the dimetric ortho projection (azimuth+elevation foreshortening), NOT a bbox lerp. Use scripts/geo_transform.py / life/geo/project.js. bbox is a bounds hint only."
+  },
   "hk-airport-hd.dzi": {
     "schemaVersion": 1,
     "dzi": "hk-airport-hd.dzi",
@@ -197,6 +263,39 @@
     ],
     "note": "geo<->image is the dimetric ortho projection (azimuth+elevation foreshortening), NOT a bbox lerp. Use scripts/geo_transform.py / life/geo/project.js. bbox is a bounds hint only."
   },
+  "hkust-hd.dzi": {
+    "schemaVersion": 1,
+    "dzi": "hkust-hd.dzi",
+    "image": {
+      "width": 8192,
+      "height": 6144
+    },
+    "tile": {
+      "size": 256,
+      "overlap": 1,
+      "format": "png"
+    },
+    "center": {
+      "lat": 22.336,
+      "lon": 114.263
+    },
+    "projection": {
+      "type": "orthographic-dimetric",
+      "azimuthDeg": -15.0,
+      "elevationDeg": -26.565,
+      "viewHeightMeters": 1500.0,
+      "targetHeightMeters": 5.0,
+      "metersPerDegLat": 111320.0
+    },
+    "bboxOrder": "[w,s,e,n]",
+    "bbox": [
+      114.24940371510314,
+      22.319123169281877,
+      114.27659628489687,
+      22.35287683071812
+    ],
+    "note": "geo<->image is the dimetric ortho projection (azimuth+elevation foreshortening), NOT a bbox lerp. Use scripts/geo_transform.py / life/geo/project.js. bbox is a bounds hint only."
+  },
   "kai-tak-hd.dzi": {
     "schemaVersion": 1,
     "dzi": "kai-tak-hd.dzi",
@@ -260,6 +359,39 @@
       22.26512316928188,
       114.14159102807629,
       22.29887683071812
+    ],
+    "note": "geo<->image is the dimetric ortho projection (azimuth+elevation foreshortening), NOT a bbox lerp. Use scripts/geo_transform.py / life/geo/project.js. bbox is a bounds hint only."
+  },
+  "kowloon-tong-hd.dzi": {
+    "schemaVersion": 1,
+    "dzi": "kowloon-tong-hd.dzi",
+    "image": {
+      "width": 8192,
+      "height": 6144
+    },
+    "tile": {
+      "size": 256,
+      "overlap": 1,
+      "format": "png"
+    },
+    "center": {
+      "lat": 22.337,
+      "lon": 114.176
+    },
+    "projection": {
+      "type": "orthographic-dimetric",
+      "azimuthDeg": -15.0,
+      "elevationDeg": -26.565,
+      "viewHeightMeters": 1500.0,
+      "targetHeightMeters": 5.0,
+      "metersPerDegLat": 111320.0
+    },
+    "bboxOrder": "[w,s,e,n]",
+    "bbox": [
+      114.16240361760235,
+      22.320123169281878,
+      114.18959638239765,
+      22.35387683071812
     ],
     "note": "geo<->image is the dimetric ortho projection (azimuth+elevation foreshortening), NOT a bbox lerp. Use scripts/geo_transform.py / life/geo/project.js. bbox is a bounds hint only."
   },
@@ -527,6 +659,39 @@
     ],
     "note": "geo<->image is the dimetric ortho projection (azimuth+elevation foreshortening), NOT a bbox lerp. Use scripts/geo_transform.py / life/geo/project.js. bbox is a bounds hint only."
   },
+  "tai-po-hd.dzi": {
+    "schemaVersion": 1,
+    "dzi": "tai-po-hd.dzi",
+    "image": {
+      "width": 8192,
+      "height": 6144
+    },
+    "tile": {
+      "size": 256,
+      "overlap": 1,
+      "format": "png"
+    },
+    "center": {
+      "lat": 22.448,
+      "lon": 114.168
+    },
+    "projection": {
+      "type": "orthographic-dimetric",
+      "azimuthDeg": -15.0,
+      "elevationDeg": -26.565,
+      "viewHeightMeters": 1500.0,
+      "targetHeightMeters": 5.0,
+      "metersPerDegLat": 111320.0
+    },
+    "bboxOrder": "[w,s,e,n]",
+    "bbox": [
+      114.15439276053614,
+      22.43112316928188,
+      114.18160723946387,
+      22.464876830718122
+    ],
+    "note": "geo<->image is the dimetric ortho projection (azimuth+elevation foreshortening), NOT a bbox lerp. Use scripts/geo_transform.py / life/geo/project.js. bbox is a bounds hint only."
+  },
   "the-peak-hd.dzi": {
     "schemaVersion": 1,
     "dzi": "the-peak-hd.dzi",
@@ -590,6 +755,72 @@
       22.23712316928188,
       113.91858830866808,
       22.270876830718123
+    ],
+    "note": "geo<->image is the dimetric ortho projection (azimuth+elevation foreshortening), NOT a bbox lerp. Use scripts/geo_transform.py / life/geo/project.js. bbox is a bounds hint only."
+  },
+  "tin-shui-wai-hd.dzi": {
+    "schemaVersion": 1,
+    "dzi": "tin-shui-wai-hd.dzi",
+    "image": {
+      "width": 8192,
+      "height": 6144
+    },
+    "tile": {
+      "size": 256,
+      "overlap": 1,
+      "format": "png"
+    },
+    "center": {
+      "lat": 22.461,
+      "lon": 114.001
+    },
+    "projection": {
+      "type": "orthographic-dimetric",
+      "azimuthDeg": -15.0,
+      "elevationDeg": -26.565,
+      "viewHeightMeters": 1500.0,
+      "targetHeightMeters": 5.0,
+      "metersPerDegLat": 111320.0
+    },
+    "bboxOrder": "[w,s,e,n]",
+    "bbox": [
+      113.98739148451118,
+      22.444123169281877,
+      114.01460851548883,
+      22.47787683071812
+    ],
+    "note": "geo<->image is the dimetric ortho projection (azimuth+elevation foreshortening), NOT a bbox lerp. Use scripts/geo_transform.py / life/geo/project.js. bbox is a bounds hint only."
+  },
+  "tseung-kwan-o-hd.dzi": {
+    "schemaVersion": 1,
+    "dzi": "tseung-kwan-o-hd.dzi",
+    "image": {
+      "width": 8192,
+      "height": 6144
+    },
+    "tile": {
+      "size": 256,
+      "overlap": 1,
+      "format": "png"
+    },
+    "center": {
+      "lat": 22.308,
+      "lon": 114.259
+    },
+    "projection": {
+      "type": "orthographic-dimetric",
+      "azimuthDeg": -15.0,
+      "elevationDeg": -26.565,
+      "viewHeightMeters": 1500.0,
+      "targetHeightMeters": 5.0,
+      "metersPerDegLat": 111320.0
+    },
+    "bboxOrder": "[w,s,e,n]",
+    "bbox": [
+      114.24540644287673,
+      22.291123169281878,
+      114.27259355712327,
+      22.32487683071812
     ],
     "note": "geo<->image is the dimetric ortho projection (azimuth+elevation foreshortening), NOT a bbox lerp. Use scripts/geo_transform.py / life/geo/project.js. bbox is a bounds hint only."
   },
@@ -659,6 +890,105 @@
     ],
     "note": "geo<->image is the dimetric ortho projection (azimuth+elevation foreshortening), NOT a bbox lerp. Use scripts/geo_transform.py / life/geo/project.js. bbox is a bounds hint only."
   },
+  "tsuen-wan-hd.dzi": {
+    "schemaVersion": 1,
+    "dzi": "tsuen-wan-hd.dzi",
+    "image": {
+      "width": 8192,
+      "height": 6144
+    },
+    "tile": {
+      "size": 256,
+      "overlap": 1,
+      "format": "png"
+    },
+    "center": {
+      "lat": 22.371,
+      "lon": 114.117
+    },
+    "projection": {
+      "type": "orthographic-dimetric",
+      "azimuthDeg": -15.0,
+      "elevationDeg": -26.565,
+      "viewHeightMeters": 1500.0,
+      "targetHeightMeters": 5.0,
+      "metersPerDegLat": 111320.0
+    },
+    "bboxOrder": "[w,s,e,n]",
+    "bbox": [
+      114.10340029927788,
+      22.354123169281877,
+      114.13059970072213,
+      22.38787683071812
+    ],
+    "note": "geo<->image is the dimetric ortho projection (azimuth+elevation foreshortening), NOT a bbox lerp. Use scripts/geo_transform.py / life/geo/project.js. bbox is a bounds hint only."
+  },
+  "tuen-mun-hd.dzi": {
+    "schemaVersion": 1,
+    "dzi": "tuen-mun-hd.dzi",
+    "image": {
+      "width": 8192,
+      "height": 6144
+    },
+    "tile": {
+      "size": 256,
+      "overlap": 1,
+      "format": "png"
+    },
+    "center": {
+      "lat": 22.391,
+      "lon": 113.977
+    },
+    "projection": {
+      "type": "orthographic-dimetric",
+      "azimuthDeg": -15.0,
+      "elevationDeg": -26.565,
+      "viewHeightMeters": 1500.0,
+      "targetHeightMeters": 5.0,
+      "metersPerDegLat": 111320.0
+    },
+    "bboxOrder": "[w,s,e,n]",
+    "bbox": [
+      113.9633983443278,
+      22.374123169281876,
+      113.99060165567221,
+      22.40787683071812
+    ],
+    "note": "geo<->image is the dimetric ortho projection (azimuth+elevation foreshortening), NOT a bbox lerp. Use scripts/geo_transform.py / life/geo/project.js. bbox is a bounds hint only."
+  },
+  "tung-chung-hd.dzi": {
+    "schemaVersion": 1,
+    "dzi": "tung-chung-hd.dzi",
+    "image": {
+      "width": 8192,
+      "height": 6144
+    },
+    "tile": {
+      "size": 256,
+      "overlap": 1,
+      "format": "png"
+    },
+    "center": {
+      "lat": 22.289,
+      "lon": 113.941
+    },
+    "projection": {
+      "type": "orthographic-dimetric",
+      "azimuthDeg": -15.0,
+      "elevationDeg": -26.565,
+      "viewHeightMeters": 1500.0,
+      "targetHeightMeters": 5.0,
+      "metersPerDegLat": 111320.0
+    },
+    "bboxOrder": "[w,s,e,n]",
+    "bbox": [
+      113.92740829139434,
+      22.27212316928188,
+      113.95459170860566,
+      22.305876830718123
+    ],
+    "note": "geo<->image is the dimetric ortho projection (azimuth+elevation foreshortening), NOT a bbox lerp. Use scripts/geo_transform.py / life/geo/project.js. bbox is a bounds hint only."
+  },
   "wan-chai-hd.dzi": {
     "schemaVersion": 1,
     "dzi": "wan-chai-hd.dzi",
@@ -722,6 +1052,39 @@
       22.325123169281877,
       114.20659686998472,
       22.35887683071812
+    ],
+    "note": "geo<->image is the dimetric ortho projection (azimuth+elevation foreshortening), NOT a bbox lerp. Use scripts/geo_transform.py / life/geo/project.js. bbox is a bounds hint only."
+  },
+  "yuen-long-hd.dzi": {
+    "schemaVersion": 1,
+    "dzi": "yuen-long-hd.dzi",
+    "image": {
+      "width": 8192,
+      "height": 6144
+    },
+    "tile": {
+      "size": 256,
+      "overlap": 1,
+      "format": "png"
+    },
+    "center": {
+      "lat": 22.444,
+      "lon": 114.032
+    },
+    "projection": {
+      "type": "orthographic-dimetric",
+      "azimuthDeg": -15.0,
+      "elevationDeg": -26.565,
+      "viewHeightMeters": 1500.0,
+      "targetHeightMeters": 5.0,
+      "metersPerDegLat": 111320.0
+    },
+    "bboxOrder": "[w,s,e,n]",
+    "bbox": [
+      114.01839315297013,
+      22.427123169281877,
+      114.04560684702986,
+      22.46087683071812
     ],
     "note": "geo<->image is the dimetric ortho projection (azimuth+elevation foreshortening), NOT a bbox lerp. Use scripts/geo_transform.py / life/geo/project.js. bbox is a bounds hint only."
   },

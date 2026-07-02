@@ -49,6 +49,19 @@ DISTRICTS = {
     "cheung-chau": (22.2100, 114.0270),
     "sai-kung": (22.3820, 114.2730),
     "kennedy-town-hku": (22.2820, 114.1280),
+    # 2026-07-02 expansion: the 9 new towns (三代新市鎮 — sha-tin already above) +
+    # Kowloon Tong + the two big campuses. Same 8×6 @ vh1500 template, f2 raw + γ0.78.
+    "tsuen-wan": (22.371, 114.117),
+    "tuen-mun": (22.391, 113.977),
+    "tseung-kwan-o": (22.308, 114.259),
+    "kowloon-tong": (22.337, 114.176),
+    "yuen-long": (22.444, 114.032),
+    "tai-po": (22.448, 114.168),
+    "fanling-sheung-shui": (22.497, 114.133),
+    "tin-shui-wai": (22.461, 114.001),
+    "tung-chung": (22.289, 113.941),
+    "cuhk": (22.4196, 114.2068),
+    "hkust": (22.336, 114.263),
 }
 # All HD districts share the same grid: 8 cols × 6 rows × 1024 canvas.
 HD_IMAGE = (8 * 1024, 6 * 1024)  # 8192 × 6144

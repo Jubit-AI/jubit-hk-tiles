@@ -39,6 +39,16 @@
       border-radius: 6px; padding: 5px 9px; cursor: pointer; letter-spacing: 0.2px;
     }
     #scenarios button.active { background: #C7A25B; }
+    /* Phase D — the toy-planet entrance: every map deep-links into its living
+       3D tiny planet on jubuddy.com (the gamified twin of this atlas). */
+    #planet-link {
+      position: fixed; left: 12px; bottom: 44px; z-index: 10;
+      font: 700 12px/1.2 -apple-system, system-ui, sans-serif; color: #1f1a17;
+      background: rgba(246, 241, 232, 0.95); border: 1px solid #1f1a17;
+      border-radius: 8px; padding: 8px 12px; text-decoration: none;
+      letter-spacing: 0.2px; box-shadow: 0 2px 6px rgba(31,26,23,0.18);
+    }
+    #planet-link:hover { background: #C7A25B; }
   </style>
 </head>
 <body>
@@ -56,6 +66,10 @@
     <button data-dzi="territory-rain.dzi" data-scenario="rain">Rain</button>
     <button data-dzi="territory-typhoon.dzi" data-scenario="typhoon">Typhoon</button>
   </div>
+  <a id="planet-link" href="https://jubuddy.com/planet" target="_blank" rel="noopener noreferrer"
+     title="Walk this map as a living 3D toy planet — trams, ferries, trains and street life">
+    🪐 Enter the toy planet
+  </a>
   <div id="osd"></div>
   <div id="attribution">
     Building data © <b>The Government of the Hong Kong SAR (Lands Department)</b>,
@@ -86,6 +100,65 @@
       // pixel-art-friendly: keep edges crisp when zoomed past native res
       imageSmoothingEnabled: false,
     });
+    // The toy-planet entrance: every DZI maps to its living 3D planet on
+    // jubuddy.com/planet (the gamified twin — walkable districts, moving
+    // transport, HK life-stories). Kept in lockstep with jubuddy's
+    // DISTRICT_TO_ISO_DZI (the reverse mapping).
+    const PLANET_BASE = "https://jubuddy.com/planet";
+    const DZI_TO_PLANET = {
+      "central-hd.dzi": "central-region",
+      "central.dzi": "central-region",
+      "tst-hd.dzi": "tsim-sha-tsui",
+      "the-peak-hd.dzi": "the-peak",
+      "mongkok-hd.dzi": "mong-kok",
+      "causeway-hd.dzi": "causeway",
+      "kai-tak-hd.dzi": "kai-tak",
+      "tian-tan-buddha-hd.dzi": "tian-tan-buddha",
+      "sha-tin-hd.dzi": "sha-tin",
+      "wan-chai-hd.dzi": "wan-chai",
+      "sham-shui-po-hd.dzi": "sham-shui-po",
+      "aberdeen-hd.dzi": "aberdeen",
+      "stanley-hd.dzi": "stanley",
+      "north-point-hd.dzi": "north-point",
+      "wong-tai-sin-hd.dzi": "wong-tai-sin",
+      "kennedy-town-hku-hd.dzi": "kennedy-town-hku",
+      "ocean-park-hd.dzi": "ocean-park",
+      "repulse-bay-hd.dzi": "repulse-bay",
+      "tsing-ma-bridge-hd.dzi": "tsing-ma-bridge",
+      "hk-disneyland-hd.dzi": "hk-disneyland",
+      "hk-airport-hd.dzi": "hk-airport",
+      "cheung-chau-hd.dzi": "cheung-chau",
+      "sai-kung-hd.dzi": "sai-kung",
+      "tsuen-wan-hd.dzi": "tsuen-wan",
+      "tuen-mun-hd.dzi": "tuen-mun",
+      "tseung-kwan-o-hd.dzi": "tseung-kwan-o",
+      "kowloon-tong-hd.dzi": "kowloon-tong",
+      "yuen-long-hd.dzi": "yuen-long",
+      "tai-po-hd.dzi": "tai-po",
+      "fanling-sheung-shui-hd.dzi": "fanling-sheung-shui",
+      "tin-shui-wai-hd.dzi": "tin-shui-wai",
+      "tung-chung-hd.dzi": "tung-chung",
+      "cuhk-hd.dzi": "cuhk",
+      "hkust-hd.dzi": "hkust",
+      "hk-island-strip.dzi": "hk-island-north",
+      "downtown-b5.dzi": "tile-b5",
+      "downtown-b6.dzi": "tile-b6",
+      "downtown-b7.dzi": "tile-b7",
+      "downtown-c5.dzi": "tile-c5",
+      "downtown-c6.dzi": "tile-c6",
+      "downtown-c7.dzi": "tile-c7",
+    };
+    const planetLink = document.getElementById("planet-link");
+    const syncPlanetLink = (d) => {
+      // territory (any weather scenario) → the whole-HK orbit planet
+      const district = DZI_TO_PLANET[d];
+      planetLink.href = d.startsWith("territory")
+        ? PLANET_BASE + "?view=hk"
+        : district
+          ? PLANET_BASE + "?district=" + encodeURIComponent(district)
+          : PLANET_BASE;
+    };
+
     // Map-mode switcher — swap between the baked DZI maps in place.
     const mapBtns = [...document.querySelectorAll("#maps button")];
     const scenBtns = [...document.querySelectorAll("#scenarios button")];
@@ -98,12 +171,12 @@
 
     mapBtns.forEach((b) => b.addEventListener("click", () => {
       const d = b.dataset.dzi;
-      viewer.open(d); setMapActive(d); syncScenAvail(d);
+      viewer.open(d); setMapActive(d); syncScenAvail(d); syncPlanetLink(d);
       setScenActive(territoryActive(d) ? "territory.dzi" : null); // base map = Day
     }));
     scenBtns.forEach((b) => b.addEventListener("click", () => {
       const d = b.dataset.dzi;
-      viewer.open(d); setScenActive(d); setMapActive("territory.dzi");
+      viewer.open(d); setScenActive(d); setMapActive("territory.dzi"); syncPlanetLink(d);
     }));
 
     // Graceful fallback: a scenario variant DZI may not be generated yet. If an
@@ -115,7 +188,7 @@
       }
     });
 
-    setMapActive(dzi); syncScenAvail(dzi); setScenActive(territoryActive(dzi) ? "territory.dzi" : null);
+    setMapActive(dzi); syncScenAvail(dzi); setScenActive(territoryActive(dzi) ? "territory.dzi" : null); syncPlanetLink(dzi);
   </script>
 </body>
 </html>

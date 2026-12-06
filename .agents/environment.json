@@ -1,0 +1,3 @@
+{
+  "install": "dpkg -s libvips42t64 >/dev/null 2>&1 || (sudo apt-get update && DEBIAN_FRONTEND=noninteractive sudo apt-get install -y --no-install-recommends libvips42t64); uv sync --frozen && (cd src/app && bun install --frozen-lockfile) && (cd src/web_render && bun install --no-save)"
+}
